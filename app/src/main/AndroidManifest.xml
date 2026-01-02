@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Pmobile"
+        tools:targetApi="31">
+
+        <!-- LOGIN (LAUNCHER) -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- AUTH -->
+        <activity android:name=".RegisterActivity" android:exported="false"/>
+        <activity android:name=".LupaPasswordActivity" android:exported="false"/>
+
+        <!-- MAIN -->
+        <activity android:name=".activity.MainActivity" android:exported="false"/>
+
+        <!-- SETTINGS -->
+        <activity android:name=".PengaturanActivity" android:exported="false"/>
+        <activity android:name=".EditNamaActivity" android:exported="false"/>
+
+        <!-- JADWAL -->
+        <activity android:name=".activity.JadwalActivity" android:exported="false"/>
+        <activity android:name=".activity.TambahJadwalActivity" android:exported="false"/>
+        <activity android:name=".activity.EditJadwalActivity" android:exported="false"/>
+        <activity android:name=".activity.KelolaJadwalActivity" android:exported="false"/>
+
+        <!-- TUGAS -->
+        <activity android:name=".activity.TugasActivity" android:exported="false"/>
+        <activity android:name=".activity.TambahTugasActivity" android:exported="false"/>
+        <activity android:name=".activity.EditTugasActivity" android:exported="false"/>
+        <activity android:name=".activity.TugasSelesaiActivity" android:exported="false"/>
+
+        <!-- SPLASH (Tidak dipakai lagi, bisa dihapus) -->
+        <activity android:name=".SplashActivity" android:exported="false"/>
+
+    </application>
+</manifest>
